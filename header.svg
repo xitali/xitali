@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Emanuel Włoch — Full-stack developer">
+<defs>
+<linearGradient id="bg" x2="1" y2=".45"><stop stop-color="#080e1c"/><stop offset="1" stop-color="#181743"/></linearGradient>
+<linearGradient id="ink"><stop stop-color="#4378ff" stop-opacity="0"/><stop offset=".38" stop-color="#51e6ff"/><stop offset=".72" stop-color="#9171ff"/><stop offset="1" stop-color="#fa81ce"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#809cff" opacity=".23"/></pattern>
+<clipPath id="frame"><rect width="1200" height="340" rx="26"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="340" fill="url(#bg)"/>
+<rect width="1200" height="340" fill="url(#grid)"/>
+<g fill="none" stroke="url(#ink)" stroke-width="1.65">
+<path d="M520 330 C720 390 760 -170 946 119 S1160 308 1300 50"/>
+<path d="M520 327 C720 384 760 -161 946 123 S1160 298 1300 53"/>
+<path d="M520 324 C720 378 760 -152 946 127 S1160 288 1300 56"/>
+<path d="M520 321 C720 372 760 -143 946 131 S1160 278 1300 59"/>
+<path d="M520 318 C720 366 760 -134 946 135 S1160 268 1300 62"/>
+<path d="M520 315 C720 360 760 -125 946 139 S1160 258 1300 65"/>
+<path d="M520 312 C720 354 760 -116 946 143 S1160 248 1300 68"/>
+<path d="M520 309 C720 348 760 -107 946 147 S1160 238 1300 71"/>
+<path d="M520 306 C720 342 760 -98 946 151 S1160 228 1300 74"/>
+<path d="M520 303 C720 336 760 -89 946 155 S1160 218 1300 77"/>
+<path d="M520 300 C720 330 760 -80 946 159 S1160 208 1300 80"/>
+<path d="M520 297 C720 324 760 -71 946 163 S1160 198 1300 83"/>
+<path d="M520 294 C720 318 760 -62 946 167 S1160 188 1300 86"/>
+<path d="M520 291 C720 312 760 -53 946 171 S1160 178 1300 89"/>
+<path d="M520 288 C720 306 760 -44 946 175 S1160 168 1300 92"/>
+<path d="M520 285 C720 300 760 -35 946 179 S1160 158 1300 95"/>
+<path d="M520 282 C720 294 760 -26 946 183 S1160 148 1300 98"/>
+<path d="M520 279 C720 288 760 -17 946 187 S1160 138 1300 101"/>
+<path d="M520 276 C720 282 760 -8 946 191 S1160 128 1300 104"/>
+<path d="M520 273 C720 276 760 1 946 195 S1160 118 1300 107"/>
+<path d="M520 270 C720 270 760 10 946 199 S1160 108 1300 110"/>
+<path d="M520 267 C720 264 760 19 946 203 S1160 98 1300 113"/>
+<path d="M520 264 C720 258 760 28 946 207 S1160 88 1300 116"/>
+<path d="M520 261 C720 252 760 37 946 211 S1160 78 1300 119"/>
+<path d="M520 258 C720 246 760 46 946 215 S1160 68 1300 122"/>
+<path d="M520 255 C720 240 760 55 946 219 S1160 58 1300 125"/>
+<path d="M520 252 C720 234 760 64 946 223 S1160 48 1300 128"/>
+<path d="M520 249 C720 228 760 73 946 227 S1160 38 1300 131"/>
+<path d="M520 246 C720 222 760 82 946 231 S1160 28 1300 134"/>
+<path d="M520 243 C720 216 760 91 946 235 S1160 18 1300 137"/>
+<path d="M520 240 C720 210 760 100 946 239 S1160 8 1300 140"/>
+<path d="M520 237 C720 204 760 109 946 243 S1160 -2 1300 143"/>
+<path d="M520 234 C720 198 760 118 946 247 S1160 -12 1300 146"/>
+<path d="M520 231 C720 192 760 127 946 251 S1160 -22 1300 149"/>
+<path d="M520 228 C720 186 760 136 946 255 S1160 -32 1300 152"/>
+<path d="M520 225 C720 180 760 145 946 259 S1160 -42 1300 155"/>
+<path d="M520 222 C720 174 760 154 946 263 S1160 -52 1300 158"/>
+<path d="M520 219 C720 168 760 163 946 267 S1160 -62 1300 161"/>
+<path d="M520 216 C720 162 760 172 946 271 S1160 -72 1300 164"/>
+<path d="M520 213 C720 156 760 181 946 275 S1160 -82 1300 167"/>
+<path d="M520 210 C720 150 760 190 946 279 S1160 -92 1300 170"/>
+<path d="M520 207 C720 144 760 199 946 283 S1160 -102 1300 173"/>
+<path d="M520 204 C720 138 760 208 946 287 S1160 -112 1300 176"/>
+<path d="M520 201 C720 132 760 217 946 291 S1160 -122 1300 179"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="60" y="81" font-size="44" font-weight="bold" letter-spacing="-3" fill="#69e4ff">ew/</text>
+<text x="60" y="185" font-size="82" font-weight="bold" letter-spacing="-4" fill="#f7faff">Emanuel Włoch</text>
+<text x="65" y="244" font-size="25" letter-spacing="5" fill="#b9c9ff">FULL-STACK DEVELOPER</text>
+</g></g></svg>
